@@ -4,11 +4,11 @@
 
 <a href="https://trendshift.io/repositories/16144" target="_blank"><img src="https://trendshift.io/api/badge/repositories/16144" alt="666ghj%2FMiroFish | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-简洁通用的群体智能引擎，预测万物
+A simple and universal swarm intelligence engine for predicting anything
 </br>
-<em>A Simple and Universal Swarm Intelligence Engine, Predicting Anything</em>
+<em>Build a parallel world, simulate collective behavior, and test futures before they happen.</em>
 
-<a href="https://www.shanda.com/" target="_blank"><img src="./static/image/shanda_logo.png" alt="666ghj%2MiroFish | Shanda" height="40"/></a>
+<a href="https://www.shanda.com/" target="_blank"><img src="./static/image/shanda_logo.png" alt="666ghj%2FMiroFish | Shanda" height="40"/></a>
 
 [![GitHub Stars](https://img.shields.io/github/stars/666ghj/MiroFish?style=flat-square&color=DAA520)](https://github.com/666ghj/MiroFish/stargazers)
 [![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/watchers)
@@ -20,179 +20,169 @@
 [![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mirofish_ai)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mirofish_ai/)
 
-[English](./README-EN.md) | [中文文档](./README.md)
+[English](./README.md)
 
 </div>
 
-## ⚡ 项目概述
+## Overview
 
-**MiroFish** 是一款基于多智能体技术的新一代 AI 预测引擎。通过提取现实世界的种子信息（如突发新闻、政策草案、金融信号），自动构建出高保真的平行数字世界。在此空间内，成千上万个具备独立人格、长期记忆与行为逻辑的智能体进行自由交互与社会演化。你可透过「上帝视角」动态注入变量，精准推演未来走向——**让未来在数字沙盘中预演，助决策在百战模拟后胜出**。
+**MiroFish** is a multi-agent prediction engine that turns real-world seed material into a high-fidelity parallel digital world. Upload a report, article, policy draft, story, or other source material, describe the future scenario you want to test, and MiroFish builds a graph-grounded simulation world populated by agents with memory, behavior, and social dynamics.
 
-> 你只需：上传种子材料（数据分析报告或者有趣的小说故事），并用自然语言描述预测需求</br>
-> MiroFish 将返回：一份详尽的预测报告，以及一个可深度交互的高保真数字世界
+Inside that world, thousands of agents can react, interact, amplify information, and evolve collectively. You can observe the result from a control-plane view, inspect the graph as it changes, generate a report, and continue talking to the simulated world after the run.
 
-### 我们的愿景
+> You provide: source material plus a natural-language prediction or simulation goal  
+> MiroFish returns: a detailed forecast report and an interactive simulated world you can explore further
 
-MiroFish 致力于打造映射现实的群体智能镜像，通过捕捉个体互动引发的群体涌现，突破传统预测的局限：
+### Vision
 
-- **于宏观**：我们是决策者的预演实验室，让政策与公关在零风险中试错
-- **于微观**：我们是个人用户的创意沙盘，无论是推演小说结局还是探索脑洞，皆可有趣、好玩、触手可及
+MiroFish aims to make collective-intelligence simulation practical for both serious decision support and creative exploration.
 
-从严肃预测到趣味仿真，我们让每一个如果都能看见结果，让预测万物成为可能。
+- For macro use cases, it acts as a rehearsal lab for policy, crisis response, strategy, and communications.
+- For individual users, it acts as a playful sandbox for alternate futures, fictional worlds, and thought experiments.
 
-## 🌐 在线体验
+From high-stakes forecasting to imaginative simulation, MiroFish helps turn every "what if" into something observable.
 
-欢迎访问在线 Demo 演示环境，体验我们为你准备的一次关于热点舆情事件的推演预测：[mirofish-live-demo](https://666ghj.github.io/mirofish-demo/)
+## Live Demo
 
-## 📸 系统截图
+Try the online demo here: [mirofish-live-demo](https://666ghj.github.io/mirofish-demo/)
+
+## Screenshots
 
 <div align="center">
 <table>
 <tr>
-<td><img src="./static/image/Screenshot/运行截图1.png" alt="截图1" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图2.png" alt="截图2" width="100%"/></td>
+<td><img src="./static/image/Screenshot/screenshot-1.png" alt="Screenshot 1" width="100%"/></td>
+<td><img src="./static/image/Screenshot/screenshot-2.png" alt="Screenshot 2" width="100%"/></td>
 </tr>
 <tr>
-<td><img src="./static/image/Screenshot/运行截图3.png" alt="截图3" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图4.png" alt="截图4" width="100%"/></td>
+<td><img src="./static/image/Screenshot/screenshot-3.png" alt="Screenshot 3" width="100%"/></td>
+<td><img src="./static/image/Screenshot/screenshot-4.png" alt="Screenshot 4" width="100%"/></td>
 </tr>
 <tr>
-<td><img src="./static/image/Screenshot/运行截图5.png" alt="截图5" width="100%"/></td>
-<td><img src="./static/image/Screenshot/运行截图6.png" alt="截图6" width="100%"/></td>
+<td><img src="./static/image/Screenshot/screenshot-5.png" alt="Screenshot 5" width="100%"/></td>
+<td><img src="./static/image/Screenshot/screenshot-6.png" alt="Screenshot 6" width="100%"/></td>
 </tr>
 </table>
 </div>
 
-## 🎬 演示视频
+## Demo Videos
 
-### 1. 武汉大学舆情推演预测 + MiroFish项目讲解
-
-<div align="center">
-<a href="https://www.bilibili.com/video/BV1VYBsBHEMY/" target="_blank"><img src="./static/image/武大模拟演示封面.png" alt="MiroFish Demo Video" width="75%"/></a>
-
-点击图片查看使用微舆BettaFish生成的《武大舆情报告》进行预测的完整演示视频
-</div>
-
-### 2. 《红楼梦》失传结局推演预测
+### 1. Wuhan University public-opinion simulation and MiroFish walkthrough
 
 <div align="center">
-<a href="https://www.bilibili.com/video/BV1cPk3BBExq" target="_blank"><img src="./static/image/红楼梦模拟推演封面.jpg" alt="MiroFish Demo Video" width="75%"/></a>
+<a href="https://www.bilibili.com/video/BV1VYBsBHEMY/" target="_blank"><img src="./static/image/wuhan-university-demo-cover.png" alt="MiroFish Demo Video" width="75%"/></a>
 
-点击图片查看基于《红楼梦》前80回数十万字，MiroFish深度预测失传结局
+Click the image to watch a full walkthrough built from a Wuhan University public-opinion report.
 </div>
 
-> **金融方向推演预测**、**时政要闻推演预测**等示例陆续更新中...
+### 2. Dream of the Red Chamber lost-ending simulation
 
-## 🔄 工作流程
+<div align="center">
+<a href="https://www.bilibili.com/video/BV1cPk3BBExq" target="_blank"><img src="./static/image/dream-of-the-red-chamber-demo-cover.jpg" alt="MiroFish Demo Video" width="75%"/></a>
 
-1. **图谱构建**：现实种子提取 & 个体与群体记忆注入 & GraphRAG构建
-2. **环境搭建**：实体关系抽取 & 人设生成 & 环境配置Agent注入仿真参数
-3. **开始模拟**：双平台并行模拟 & 自动解析预测需求 & 动态更新时序记忆
-4. **报告生成**：ReportAgent拥有丰富的工具集与模拟后环境进行深度交互
-5. **深度互动**：与模拟世界中的任意一位进行对话 & 与ReportAgent进行对话
+Click the image to watch MiroFish simulate and extrapolate a lost ending from the first 80 chapters of *Dream of the Red Chamber*.
+</div>
 
-## 🚀 快速开始
+More examples for finance, policy, and current-events forecasting are planned.
 
-### 一、源码部署（推荐）
+## Workflow
 
-#### 前置要求
+1. **Graph Build**: extract real-world signals, inject memory, and build a GraphRAG knowledge graph
+2. **Environment Setup**: generate personas, relationships, and simulation configuration
+3. **Run Simulation**: execute the dual-platform simulation with dynamic memory updates
+4. **Report Generation**: let Report Agent investigate and write a structured forecast report
+5. **Interaction**: continue chatting with Report Agent or with individuals inside the simulated world
 
-| 工具 | 版本要求 | 说明 | 安装检查 |
-|------|---------|------|---------|
-| **Node.js** | 18+ | 前端运行环境，包含 npm | `node -v` |
-| **Python** | ≥3.11, ≤3.12 | 后端运行环境 | `python --version` |
-| **uv** | 最新版 | Python 包管理器 | `uv --version` |
+## Quick Start
 
-#### 1. 配置环境变量
+### Option 1: Source setup
+
+#### Prerequisites
+
+| Tool | Version | Description | Check |
+|------|---------|-------------|-------|
+| **Node.js** | 18+ | Frontend runtime with npm | `node -v` |
+| **Python** | >=3.11, <=3.12 | Backend runtime | `python --version` |
+| **uv** | Latest | Python package manager | `uv --version` |
+
+#### 1. Configure environment variables
 
 ```bash
-# 复制示例配置文件
 cp .env.example .env
-
-# 编辑 .env 文件，填入必要的 API 密钥
 ```
 
-**必需的环境变量：**
+Then edit `.env` and fill in the required API keys.
+
+Required variables:
 
 ```env
-# LLM API配置（支持 OpenAI SDK 格式的任意 LLM API）
-# 推荐使用阿里百炼平台qwen-plus模型：https://bailian.console.aliyun.com/
-# 注意消耗较大，可先进行小于40轮的模拟尝试
+# LLM API configuration
+# Any OpenAI-compatible provider should work.
+# qwen-plus is a good default starting point.
 LLM_API_KEY=your_api_key
 LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
 LLM_MODEL_NAME=qwen-plus
 
-# Zep Cloud 配置
-# 每月免费额度即可支撑简单使用：https://app.getzep.com/
+# Zep Cloud configuration
 ZEP_API_KEY=your_zep_api_key
 ```
 
-#### 2. 安装依赖
+#### 2. Install dependencies
 
 ```bash
-# 一键安装所有依赖（根目录 + 前端 + 后端）
+# Install root, frontend, and backend dependencies
 npm run setup:all
 ```
 
-或者分步安装：
+Or install in steps:
 
 ```bash
-# 安装 Node 依赖（根目录 + 前端）
+# Install root and frontend dependencies
 npm run setup
 
-# 安装 Python 依赖（后端，自动创建虚拟环境）
+# Install backend dependencies and create the virtual environment
 npm run setup:backend
 ```
 
-#### 3. 启动服务
+#### 3. Start the app
 
 ```bash
-# 同时启动前后端（在项目根目录执行）
+# Start both frontend and backend from the repo root
 npm run dev
 ```
 
-**服务地址：**
-- 前端：`http://localhost:3000`
-- 后端 API：`http://localhost:5001`
+Service URLs:
 
-**单独启动：**
+- Frontend: `http://localhost:3000`
+- Backend API: `http://localhost:5001`
+
+Run services individually:
 
 ```bash
-npm run backend   # 仅启动后端
-npm run frontend  # 仅启动前端
+npm run backend
+npm run frontend
 ```
 
-### 二、Docker 部署
+### Option 2: Docker
 
 ```bash
-# 1. 配置环境变量（同源码部署）
 cp .env.example .env
-
-# 2. 拉取镜像并启动
 docker compose up -d
 ```
 
-默认会读取根目录下的 `.env`，并映射端口 `3000（前端）/5001（后端）`
+By default Docker reads `.env` from the repo root and exposes ports `3000` and `5001`.
 
-> 在 `docker-compose.yml` 中已通过注释提供加速镜像地址，可按需替换
+## Community
 
-## 📬 更多交流
+The MiroFish team is hiring for full-time and internship roles. If you are interested in multi-agent systems and LLM applications, send your resume to `mirofish@shanda.com`.
 
-<div align="center">
-<img src="./static/image/QQ群.png" alt="QQ交流群" width="60%"/>
-</div>
+## Acknowledgments
 
-&nbsp;
+MiroFish is strategically supported and incubated by Shanda Group.
 
-MiroFish团队长期招募全职/实习，如果你对多Agent应用感兴趣，欢迎投递简历至：**mirofish@shanda.com**
+The simulation engine is powered by **[OASIS](https://github.com/camel-ai/oasis)**. Thanks to the CAMEL-AI team for their open-source work.
 
-## 📄 致谢
-
-**MiroFish 得到了盛大集团的战略支持和孵化！**
-
-MiroFish 的仿真引擎由 **[OASIS](https://github.com/camel-ai/oasis)** 驱动，我们衷心感谢 CAMEL-AI 团队的开源贡献！
-
-## 📈 项目统计
+## Project Stats
 
 <a href="https://www.star-history.com/#666ghj/MiroFish&type=date&legend=top-left">
  <picture>
